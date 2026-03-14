@@ -29,14 +29,14 @@ Testing artifacts and validation results for the [Flipping Utilities](https://gi
 | 6 | Post-Import Trading | BLOCKED (requires OSRS login) |
 | 7 | Multi-Account Support | PASS |
 | 8 | Import Button UI | PASS |
-| 9 | JSON Fallback | PARTIAL PASS |
+| 9 | JSON Fallback | PASS |
 | 10 | Clean Shutdown | PASS |
 | 11a | Accountwide Import Block | PASS |
 | 11b | Wrong File Format | PASS |
 | 11c | CSV Export After Import | PASS |
 | 11d | Time Interval Filters | PASS |
 
-**11 passed, 2 partial pass, 2 blocked (require in-game login), 1 pending**
+**12 passed, 1 partial pass, 2 blocked (require in-game login), 1 pending**
 
 ## Bugs Found & Fixed
 
@@ -44,7 +44,7 @@ Testing artifacts and validation results for the [Flipping Utilities](https://gi
 |-----|----------|--------|
 | Import buttons placed in dead `SettingsPanel` class (never instantiated) | High | Fixed -- moved to Stats tab |
 | Import into "Accountwide" view causes data duplication | Medium | Fixed -- blocked with warning |
-| SQLite JDBC silently replaces corrupted db instead of triggering fallback | Low | Documented -- future improvement |
+| SQLite JDBC silently replaces corrupted db instead of triggering fallback | Low | Fixed -- header validation before connection |
 
 ## Files
 
