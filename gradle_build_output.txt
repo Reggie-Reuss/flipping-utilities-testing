@@ -1,0 +1,77 @@
+
+> Task :compileJava
+rl-plugin/src\main\java\com\flippingutilities\model\OfferEvent.java:51: warning: Not generating hashCode: One of equals or hashCode exists. You should either write both of these or none of these (in the latter case, lombok generates them).
+@Data
+^
+rl-plugin/src\main\java\com\flippingutilities\model\FlippingItem.java:86: warning: Not generating setValidFlippingPanelItem(): A method with that name already exists
+	private Boolean validFlippingPanelItem;
+	                ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+2 warnings
+
+> Task :processResources UP-TO-DATE
+> Task :classes
+> Task :jar UP-TO-DATE
+> Task :assemble UP-TO-DATE
+
+> Task :compileTestJava
+Note: rl-plugin/src\test\java\com\flippingutilities\PluginRunner.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test FAILED
+
+com.flippingutilities.HistoryManagerTest > pairUnevenMarginChecksTest FAILED
+    java.lang.AssertionError at HistoryManagerTest.java:260
+
+com.flippingutilities.HistoryManagerTest > testCreateFlips FAILED
+    java.lang.AssertionError at HistoryManagerTest.java:165
+
+com.flippingutilities.HistoryManagerTest > offersCorrectlyTruncatedTest FAILED
+    java.lang.AssertionError at HistoryManagerTest.java:372
+
+com.flippingutilities.HistoryManagerTest > historyManagerCorrectlyUpdatedTest FAILED
+    java.lang.AssertionError at HistoryManagerTest.java:99
+
+com.flippingutilities.HistoryManagerTest > getProfitCorrectnessTest FAILED
+    java.lang.AssertionError at HistoryManagerTest.java:112
+
+com.flippingutilities.TestRunner > com.flippingutilities.HistoryManagerTest.pairUnevenMarginChecksTest FAILED
+    java.lang.AssertionError at HistoryManagerTest.java:260
+
+com.flippingutilities.TestRunner > com.flippingutilities.HistoryManagerTest.testCreateFlips FAILED
+    java.lang.AssertionError at HistoryManagerTest.java:165
+
+com.flippingutilities.TestRunner > com.flippingutilities.HistoryManagerTest.offersCorrectlyTruncatedTest FAILED
+    java.lang.AssertionError at HistoryManagerTest.java:372
+
+com.flippingutilities.TestRunner > com.flippingutilities.HistoryManagerTest.historyManagerCorrectlyUpdatedTest FAILED
+    java.lang.AssertionError at HistoryManagerTest.java:99
+
+com.flippingutilities.TestRunner > com.flippingutilities.HistoryManagerTest.getProfitCorrectnessTest FAILED
+    java.lang.AssertionError at HistoryManagerTest.java:112
+
+25 tests completed, 10 failed
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':test'.
+> There were failing tests. See the report at: file:///rl-plugin/build/reports/tests/test/index.html
+
+* Try:
+Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output. Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 7.0.
+Use '--warning-mode all' to show the individual deprecation warnings.
+See https://docs.gradle.org/6.6.1/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD FAILED in 3s
+5 actionable tasks: 3 executed, 2 up-to-date

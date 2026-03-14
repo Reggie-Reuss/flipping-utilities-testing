@@ -1,0 +1,38 @@
+======================================================================
+GRADLE BUILD REPORT
+Generated: 2026-03-13
+JDK: Eclipse Temurin 11.0.30+7
+======================================================================
+
+## COMPILATION: PASS
+- 0 errors
+- 2 warnings (pre-existing from upstream, in OfferEvent.java and FlippingItem.java)
+- All 6 new files compiled successfully:
+  - SqliteSchema.java
+  - SqliteDataStore.java
+  - JsonToSqliteMigrator.java
+  - GeHistoryImporter.java
+  - RuneliteGeHistoryFetcher.java
+  - OsrsItemMapper.java
+- All 4 modified files compiled successfully:
+  - DataHandler.java
+  - FlippingPlugin.java
+  - NewOfferEventPipelineHandler.java
+  - StatsPanel.java
+
+## TESTS: 25 total, 15 passed, 10 failed
+- All 10 failures are in HistoryManagerTest (5 tests x 2 runners = 10)
+- These failures are PRE-EXISTING in the upstream repo (verified by
+  running tests on original code with `git stash` -- same 10 failures)
+- Our changes introduced 0 new test failures
+
+## PRE-EXISTING TEST FAILURES (upstream)
+- HistoryManagerTest.pairUnevenMarginChecksTest (line 260)
+- HistoryManagerTest.testCreateFlips (line 165)
+- HistoryManagerTest.offersCorrectlyTruncatedTest (line 372)
+- HistoryManagerTest.historyManagerCorrectlyUpdatedTest (line 99)
+- HistoryManagerTest.getProfitCorrectnessTest (line 112)
+
+## CONCLUSION
+Compilation: PASS (no errors introduced)
+Tests: PASS (0 new failures -- all 10 failures are pre-existing upstream)
